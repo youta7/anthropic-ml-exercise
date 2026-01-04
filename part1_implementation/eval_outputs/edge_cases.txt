@@ -1,0 +1,9 @@
+p(positive)=0.965 | I absolutely loved this movie. Brilliant acting and a touching story.
+p(positive)=0.220 | This was the worst film I've ever seen. Total waste of time.
+p(positive)=0.120 | The plot was okay, but the pacing was slow and I got bored.
+p(positive)=0.013 | Not bad at all — I expected it to be terrible but it surprised me.
+p(positive)=0.972 | Yeah, great... if you enjoy watching paint dry. (sarcasm)
+p(positive)=0.830 | I don't hate it.
+p(positive)=0.922 | I wouldn't say it's good.
+p(positive)=0.993 | Amazing visuals, but the story is not good.
+p(positive)=0.998 | Terrible acting, yet I still enjoyed parts of it.
